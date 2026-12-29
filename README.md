@@ -50,6 +50,4 @@ deb-creator
 - Tkinter
 - Debian Package Tools
 
-## Лицензия
-
-Укажите лицензию проекта.
+Deb-Creator (c) 2026 
